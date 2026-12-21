@@ -91,12 +91,19 @@ h2:after{content:"";display:block;width:0;height:4px;border-radius:4px;backgroun
 html{overflow-x:hidden;overscroll-behavior-x:none}
 body{position:relative}
 @supports (overflow:clip){html,body{overflow-x:clip}}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.seg button,.sys input,.sys select{border:1px solid #9ce6c155;border-radius:30px;padding:6px 16px;font-size:13px;transition:.3s}
+.seg .on{background:var(--mint);color:var(--bg);font-weight:600;scale:1.06}.sys input,.sys select{background:var(--p2);color:var(--text);font-family:inherit;color-scheme:dark}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kpi div,.row{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px}
+.kpi b{display:block;font-size:24px;color:var(--mint)}.row{margin-top:10px;font-size:13px}.row strong{display:block;font-size:15px}
+.meter{height:7px;background:#ffffff12;border-radius:9px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--mint2),var(--mint),var(--mint2)) 0/200%;transition:width 1s var(--e);animation:shine 2s linear infinite}
+.sys h3{margin:36px 0 4px;font-size:20px}
+.seg[hidden]{display:none}
 </style>
 </head>
 <body>
 <div id="prog"></div>
 <header><div class="w"><a class="name" href="#home">Abdelhamid Farag</a><button id="lang">العربية</button><button id="menu" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></div>
-<nav><a href="#about" data-ar="نبذة عني">About</a><a href="#services" data-ar="التخصصات">Expertise</a><a href="#work" data-ar="أعمالي">Work</a><a href="#process" data-ar="طريقة العمل">Process</a></nav></header>
+<nav><a href="#about" data-ar="نبذة عني">About</a><a href="#services" data-ar="التخصصات">Expertise</a><a href="#work" data-ar="أعمالي">Work</a><a href="#system" data-ar="السيستم">System</a><a href="#process" data-ar="طريقة العمل">Process</a></nav></header>
 <main>
 <div class="hero" id="home"><canvas></canvas><div class="w">
 <div class="stage"><div class="orbit"><b>Google</b><b>Meta</b><b>TikTok</b><b>Snapchat</b></div><div class="photo"><img src="abdelhamid-farag-portrait.png" alt="Abdelhamid Farag"></div></div>
@@ -123,6 +130,16 @@ body{position:relative}
 <section class="s w" id="work"><h2 class="r" data-ar="خبرة على أرض الواقع">Hands-on experience</h2>
 <article class="case r"><figure style="margin:0;background:#fff"><img src="nabd-homepage.webp" alt="Nabd Al Yasmin Medical Center homepage" width="1200" height="578" loading="lazy" style="display:block;width:100%;height:auto"></figure><figure style="margin:0;border-top:1px solid rgba(255,255,255,.12);background:#fff"><img src="nabd-instagram.webp" alt="Instagram profile for Nabd Al Yasmin Medical Center" width="952" height="445" loading="lazy" style="display:block;width:100%;height:auto"></figure><div><small data-ar="قطاع طبي، الرياض. إدارة التسويق">Healthcare, Riyadh. Marketing management</small><h3 data-ar="مجمع نبض الياسمين الطبي">Nabd Al Yasmin Medical Center</h3><p data-ar="إدارة الحملات المدفوعة والموقع وإنتاج المحتوى، مع التنسيق مع الميديا باير والمصمم والمونتير.">Managing paid campaigns, the website and content production, coordinating with a media buyer, designer and video editor.</p><div class="tags"><span>Paid Ads</span><span>Website</span><span>SEO</span><span>Content</span></div></div></article><article class="case r" style="margin-top:24px"><figure style="margin:0;background:#fff"><img src="dr-meteab-homepage.webp" alt="Dr. Meteab Al-Shuaibi clinic homepage" width="570" height="492" loading="lazy" style="display:block;width:100%;height:auto"></figure><figure style="margin:0;border-top:1px solid rgba(255,255,255,.12);background:#fff"><img src="doctor-instagram.webp" alt="Instagram profile for Dr. Meteab Al-Shuaibi" width="952" height="445" loading="lazy" style="display:block;width:100%;height:auto"></figure><div><small data-ar="مدير تسويق">Marketing Manager</small><h3 data-ar="تصحيح النظر مع د. متعب الشعيبي">Vision correction with Dr. Meteab Al-Shuaibi</h3><p style="margin:0" data-ar="إدارة جميع جوانب التسويق لخدمات تصحيح النظر.">Managed all aspects of marketing for the vision correction services.</p><p style="margin:10px 0 0;font-weight:600" data-ar="زيادة الإيراد بنسبة ٢٧٪">Revenue increased by 27%</p></div></article></section>
 
+<section class="s w sys" id="system"><h2 class="r" data-ar="سيستم يربط الإعلان بالحجز">A system that connects ads to bookings</h2>
+<p class="r" data-ar="أقدر أبني لك لوحة متابعة مربوطة بالحسابات الإعلانية: كل حملة عملت إيه، وكل موظفة كول سنتر حققت إيه، في أي فترة.">I can build you a dashboard connected to your ad accounts, showing what each campaign and each call center agent delivered over any period.</p>
+<small data-ar="هذا عرض توضيحي ببيانات افتراضية وليست نتائج حقيقية.">This is a demo with made-up data, not real results.</small>
+<div class="seg" id="period"><button class="on" data-d="1" data-ar="اليوم">Today</button><button data-d="30" data-ar="30 يوم">30 days</button><button data-d="365" data-ar="سنة">Year</button><button data-d="0" data-ar="فترة مخصصة">Custom</button></div>
+<div class="seg" id="range" hidden><input type="date" id="from" value="2026-12-01" aria-label="From"><input type="date" id="to" value="2026-12-21" aria-label="To"></div>
+<div class="kpi" id="kpi"></div><h3 data-ar="أداء الحملات">Campaigns</h3><div id="camps"></div><h3 data-ar="أداء الكول سنتر">Call center</h3><div id="agents"></div>
+<h3 data-ar="الخطة المناسبة لمكانك">The right plan for your business</h3>
+<div class="seg"><select id="biz" aria-label="Business"><option value="0" data-ar="عيادة أو مركز طبي">Clinic or medical center</option><option value="1" data-ar="متجر إلكتروني">Online store</option><option value="2" data-ar="مطعم أو نشاط محلي">Restaurant or local business</option></select><select id="age" aria-label="Stage"><option value="0" data-ar="مكان جديد">New business</option><option value="1" data-ar="مكان قائم">Established business</option></select></div>
+<div id="plan"></div></section>
+
 <section class="s w" id="process"><h2 class="r" data-ar="من الفهم إلى التوسع">From insight to scale</h2><div class="proc">
 <div class="r"><h3 data-ar="الفهم">Understand</h3><p data-ar="أهداف العمل والجمهور والعرض والأداء الحالي.">Business goals, audience, offer and current performance.</p></div>
 <div class="r"><h3 data-ar="التخطيط">Plan</h3><p data-ar="القنوات وهيكل الحملات والميزانية والقياس.">Channels, campaign structure, budget and measurement.</p></div>
@@ -148,6 +165,22 @@ const c=$('canvas'),x=c.getContext('2d'),dots=Array.from({length:55},()=>({x:Mat
 let on=true,W,H;const size=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight};size();addEventListener('resize',size);
 const draw=()=>{x.clearRect(0,0,W,H);x.fillStyle='#9ce6c1';for(const d of dots){if(!calm)d.y=(d.y+d.v)%1;const k=1-d.y*.75;x.globalAlpha=.1+d.y*.6;x.beginPath();x.arc(W/2+(d.x-.5)*W*k,d.y*H,1+d.y*2,0,7);x.fill()}if(on&&!calm)requestAnimationFrame(draw)};
 new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was)draw()}).observe(c);draw();
+const data=[['Google Search',220,9,3],['Meta Leads',180,12,3],['Snapchat',120,6,1],['TikTok',100,5,1]],team=[.4,.35,.25];
+const plans=[[['بحث جوجل وإعلانات ليدز على ميتا','Google Search and Meta lead ads'],['خرائط جوجل والتقييمات وفيديوهات الأطباء','Google Maps, reviews and doctor videos']],[['ميتا وتيك توك مع إعادة استهداف','Meta and TikTok with retargeting'],['سيو صفحات المنتجات ومحتوى العملاء','Product page SEO and customer content']],[['سناب وتيك توك في محيط المكان','Snapchat and TikTok around your location'],['خرائط جوجل وريلز يومية','Google Maps and regular reels']]];
+let days=1;
+const render=()=>{const a=root.lang==='ar',t=(r,e)=>a?r:e,f=n=>Math.round(n).toLocaleString('en');
+let d=days;if(!d){d=(new Date($('#to').value)-new Date($('#from').value))/864e5+1;d=d>0?d:0}
+const c=data.map(([n,sp,l,b])=>({n,sp:sp*d,l:l*d,b:b*d})),sum=k=>c.reduce((s,o)=>s+o[k],0),S=sum('sp'),L=sum('l'),B=sum('b'),max=Math.max(1,...c.map(o=>o.b));
+const row=(n,txt,w)=>`<div class="row"><strong>${n}</strong>${txt}<div class="meter"><i data-w="${w}"></i></div></div>`;
+$('#kpi').innerHTML=[[t('الإنفاق (ريال)','Spend (SAR)'),S],[t('العملاء المحتملين','Leads'),L],[t('الحجوزات','Bookings'),B],[t('تكلفة الحجز','Cost per booking'),B?S/B:0]].map(([n,v])=>`<div><small>${n}</small><b data-v="${v}">0</b></div>`).join('');
+$('#camps').innerHTML=c.map(o=>row(o.n,t(`إنفاق ${f(o.sp)} ريال، ليدز ${f(o.l)}، حجوزات ${f(o.b)}`,`SAR ${f(o.sp)} spent, ${f(o.l)} leads, ${f(o.b)} bookings`),o.b/max*100)).join('');
+let ul=L,ub=B;$('#agents').innerHTML=team.map((k,i)=>{const last=i===team.length-1,l=last?ul:Math.round(L*k),b=last?ub:Math.round(B*k),r=l?Math.round(b/l*100):0;ul-=l;ub-=b;return row(t('موظفة ','Agent ')+(i+1),t(`استلمت ${f(l)} ليد وحجزت ${f(b)}، نسبة الحجز ${r}%`,`${f(l)} leads, ${f(b)} bookings, ${r}% booked`),r)}).join('');
+const [ads,org]=plans[$('#biz').value],share=+$('#age').value?50:70;
+$('#plan').innerHTML=row(t(`إعلانات ${share}%`,`Paid ads ${share}%`),ads[a?0:1],share)+row(t(`أورجانيك ${100-share}%`,`Organic ${100-share}%`),org[a?0:1],100-share)+`<small>${t('توزيع مبدئي للمجهود، ويتغير حسب الميزانية والبيانات.','A starting split of effort, adjusted to budget and data.')}</small>`;
+$$('.sys [data-w]').forEach(e=>{e.offsetWidth;e.style.width=e.dataset.w+'%'});
+$$('#kpi b').forEach(e=>{const v=+e.dataset.v,s=performance.now(),step=n=>{if(!e.isConnected)return;const p=calm?1:Math.max(0,Math.min(1,(n-s)/800));e.textContent=f(v*p);p<1&&requestAnimationFrame(step)};requestAnimationFrame(step)})};
+$$('#period button').forEach(b=>b.onclick=()=>{$$('#period button').forEach(o=>o.classList.toggle('on',o===b));days=+b.dataset.d;$('#range').hidden=!!days;render()});
+['#from','#to','#biz','#age'].forEach(i=>$(i).onchange=render);$('#lang').addEventListener('click',render);render();
 </script>
 </body>
 </html>
