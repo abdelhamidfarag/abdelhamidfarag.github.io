@@ -86,6 +86,11 @@ h2:after{content:"";display:block;width:0;height:4px;border-radius:4px;backgroun
 @keyframes beat{50%{scale:1.1;box-shadow:0 0 0 22px #9ce6c100}0%{box-shadow:0 0 0 0 #9ce6c188}}@keyframes ring{0%{box-shadow:0 0 0 0 #9ce6c1aa}100%{box-shadow:0 0 0 14px #9ce6c100}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}header{top:env(safe-area-inset-top,0px)}
+
+/* Prevent offscreen animation from moving the document sideways. */
+html{overflow-x:hidden;overscroll-behavior-x:none}
+body{position:relative}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 </style>
 </head>
 <body>
