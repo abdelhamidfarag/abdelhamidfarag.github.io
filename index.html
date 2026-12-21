@@ -9,31 +9,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Abdelhamid Farag home"><span class="brand-mark">AF</span><span>ABDELHAMID<span class="brand-muted">.FARAG</span></span></a>
-    <nav class="desktop-nav">
+    <a class="brand" href="#home" aria-label="Home"><span class="brand-mark" aria-hidden="true">AF</span></a>
+    <nav class="desktop-nav" id="siteNavigation" aria-label="Main navigation">
       <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
       <a href="#services" data-en="Expertise" data-ar="التخصصات">Expertise</a>
       <a href="#work" data-en="Selected Work" data-ar="أعمال مختارة">Selected Work</a>
     </nav>
     <div class="header-actions">
       <button class="lang-switch" id="langToggle" type="button" aria-label="Switch language">العربية</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="siteNavigation" aria-expanded="false">☰</button>
     </div>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
+        <div class="hero-portrait"><img src="abdelhamid-farag-portrait.png" width="390" height="390" alt="Abdelhamid Farag"></div>
         <div class="eyebrow"><span class="pulse"></span><span data-en="MEDIA BUYER · PERFORMANCE MARKETING" data-ar="شراء إعلاني · تسويق قائم على الأداء">MEDIA BUYER · PERFORMANCE MARKETING</span></div>
         <h1 data-en="Turning ad spend into <em>measurable growth.</em>" data-ar="أحوّل الميزانيات الإعلانية إلى <em>نمو قابل للقياس.</em>">Turning ad spend into <em>measurable growth.</em></h1>
         <p class="hero-intro" data-en="I’m Abdelhamid Farag, a performance-focused marketer working across paid media, campaign optimization, and digital growth. I connect strategy, creative, and data to build campaigns with a clear business purpose." data-ar="أنا عبدالحميد فرج، متخصص في التسويق القائم على الأداء، وإدارة الإعلانات المدفوعة، وتحسين الحملات والنمو الرقمي. أربط بين الاستراتيجية والمحتوى والبيانات لبناء حملات تخدم أهدافًا تجارية واضحة.">I’m Abdelhamid Farag, a performance-focused marketer working across paid media, campaign optimization, and digital growth. I connect strategy, creative, and data to build campaigns with a clear business purpose.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work" data-en="Explore my work ↘" data-ar="استكشف أعمالي ↘">Explore my work ↘</a>
+          <a class="btn btn-ghost" href="abdelhamid-farag-cv.pdf" download data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</a>
         </div>
         <div class="hero-meta"><span data-en="Based in Riyadh, Saudi Arabia" data-ar="مقيم في الرياض، المملكة العربية السعودية">Based in Riyadh, Saudi Arabia</span><span class="meta-dot"></span><span data-en="Available for opportunities" data-ar="متاح للفرص المهنية">Available for opportunities</span></div>
       </div>
@@ -87,6 +89,6 @@
 
   </main>
   <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">AF</span><span>ABDELHAMID<span class="brand-muted">.FARAG</span></span></a><span>© <span id="year"></span> Abdelhamid Farag. <span data-en="Built for measurable growth." data-ar="صُمم لتحقيق نمو قابل للقياس.">Built for measurable growth.</span></span><a href="#home" class="back-top" data-en="Back to top ↑" data-ar="للأعلى ↑">Back to top ↑</a></footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
